@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.example/com.example.App",
+            "projectName": "javafx-hello"
+        },
+        {
+            "name": "JavaFX",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "com.example.App",
+            "vmArgs": "--module-path \"lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "name": "MembershipTierEvaluator",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "com.example/com.example.MembershipTierEvaluator",
+            "projectName": "javafx-hello",
+            "vmArgs": "--module-path \"lib\" --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics"
+        }
+    ]
+}
